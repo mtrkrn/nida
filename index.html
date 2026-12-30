@@ -1,0 +1,1489 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎀 NIDA'S DAILY RULES</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Quicksand & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --pink-main: #F6B8D5;
+      --soft-pink: #FCE5F0;
+      --rose-pink: #D986B5;
+      --white-pink: #FFF8FC;
+      --deep-rose: #8F4470;
+      --text-main: #592C47;
+    }
+
+    body {
+      font-family: 'Quicksand', 'Inter', sans-serif;
+      background: radial-gradient(circle at top left, #FFF8FC 0%, #FCE5F0 50%, #F6B8D5 100%);
+      color: var(--text-main);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* 3D Glossy Card */
+    .card-3d {
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.96), rgba(255, 240, 248, 0.92));
+      border-radius: 24px;
+      border: 2px solid rgba(255, 255, 255, 0.9);
+      box-shadow:
+        0 12px 28px -8px rgba(217, 134, 181, 0.35),
+        0 4px 10px -2px rgba(217, 134, 181, 0.2),
+        inset 0 2px 6px rgba(255, 255, 255, 1);
+      backdrop-filter: blur(8px);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card-3d-hover:hover {
+      transform: translateY(-3px);
+      box-shadow:
+        0 18px 34px -8px rgba(217, 134, 181, 0.45),
+        0 6px 14px -2px rgba(217, 134, 181, 0.25),
+        inset 0 2px 8px rgba(255, 255, 255, 1);
+    }
+
+    /* 3D Glossy Button */
+    .btn-3d {
+      position: relative;
+      border-radius: 18px;
+      font-weight: 700;
+      transition: all 0.15s ease;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      user-select: none;
+    }
+
+    .btn-3d-pink {
+      background: linear-gradient(180deg, #F9C6DE 0%, #D986B5 100%);
+      color: white;
+      border: 2px solid #FFEAF4;
+      box-shadow:
+        0 5px 0 #B56291,
+        0 10px 18px rgba(217, 134, 181, 0.45),
+        inset 0 2px 3px rgba(255, 255, 255, 0.65);
+    }
+
+    .btn-3d-pink:hover {
+      filter: brightness(1.04);
+      transform: translateY(-1px);
+      box-shadow:
+        0 6px 0 #B56291,
+        0 12px 22px rgba(217, 134, 181, 0.5),
+        inset 0 2px 4px rgba(255, 255, 255, 0.75);
+    }
+
+    .btn-3d-pink:active {
+      transform: translateY(4px);
+      box-shadow:
+        0 1px 0 #B56291,
+        0 4px 8px rgba(217, 134, 181, 0.35),
+        inset 0 2px 3px rgba(255, 255, 255, 0.5);
+    }
+
+    .btn-3d-soft {
+      background: linear-gradient(180deg, #FFFFFF 0%, #FCE5F0 100%);
+      color: #8F4470;
+      border: 2px solid #FFFFFF;
+      box-shadow:
+        0 4px 0 #E5B3CE,
+        0 8px 14px rgba(217, 134, 181, 0.25),
+        inset 0 2px 3px rgba(255, 255, 255, 0.9);
+    }
+
+    .btn-3d-soft:hover {
+      transform: translateY(-1px);
+      box-shadow:
+        0 5px 0 #E5B3CE,
+        0 10px 18px rgba(217, 134, 181, 0.3);
+    }
+
+    .btn-3d-soft:active {
+      transform: translateY(3px);
+      box-shadow:
+        0 1px 0 #E5B3CE,
+        0 3px 6px rgba(217, 134, 181, 0.2);
+    }
+
+    .btn-3d-green {
+      background: linear-gradient(180deg, #A7F3D0 0%, #34D399 100%);
+      color: #064E3B;
+      border: 2px solid #ECFDF5;
+      box-shadow: 0 4px 0 #059669, 0 6px 12px rgba(16, 185, 129, 0.3), inset 0 2px 3px rgba(255,255,255,0.65);
+    }
+    .btn-3d-green:active { transform: translateY(3px); box-shadow: 0 1px 0 #059669; }
+
+    .btn-3d-rose {
+      background: linear-gradient(180deg, #FECDD3 0%, #FB7185 100%);
+      color: #881337;
+      border: 2px solid #FFF1F2;
+      box-shadow: 0 4px 0 #E11D48, 0 6px 12px rgba(225, 29, 72, 0.3), inset 0 2px 3px rgba(255,255,255,0.65);
+    }
+    .btn-3d-rose:active { transform: translateY(3px); box-shadow: 0 1px 0 #E11D48; }
+
+    /* Glossy Badge */
+    .badge-glossy {
+      background: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(252,229,240,0.9));
+      border: 1px solid #fff;
+      box-shadow: 0 2px 6px rgba(217,134,181,0.25), inset 0 1px 2px #fff;
+    }
+
+    /* Custom Input */
+    .input-3d {
+      background: #FFF8FC;
+      border: 2px solid #F6B8D5;
+      border-radius: 16px;
+      box-shadow: inset 0 2px 5px rgba(217, 134, 181, 0.15);
+      transition: all 0.2s ease;
+      color: #592C47;
+    }
+    .input-3d:focus {
+      outline: none;
+      border-color: #D986B5;
+      background: #FFFFFF;
+      box-shadow: 0 0 0 4px rgba(246, 184, 213, 0.35), inset 0 1px 3px rgba(217, 134, 181, 0.1);
+    }
+
+    /* Active Nav Tab */
+    .nav-tab-active {
+      background: linear-gradient(180deg, #F9C6DE 0%, #D986B5 100%) !important;
+      color: #FFFFFF !important;
+      border-color: #FFEAF4 !important;
+      box-shadow: 0 4px 0 #B56291, 0 8px 16px rgba(217, 134, 181, 0.4), inset 0 2px 3px rgba(255,255,255,0.65) !important;
+    }
+
+    /* Animations */
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-view {
+      animation: fadeSlideUp 0.35s ease forwards;
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .float-slow {
+      animation: floatSlow 3.5s ease-in-out infinite;
+    }
+
+    /* Scrollbar Styling */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #FCE5F0; border-radius: 99px; }
+    ::-webkit-scrollbar-thumb { background: #F6B8D5; border-radius: 99px; }
+    ::-webkit-scrollbar-thumb:hover { background: #D986B5; }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#F6B8D5] selection:text-[#592C47]">
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="fixed top-4 right-4 z-[999] flex flex-col gap-2 max-w-xs w-full pointer-events-none"></div>
+
+  <!-- Main App Wrapper -->
+  <div id="app" class="min-h-screen w-full flex flex-col">
+
+    <!-- ====================================================== -->
+    <!-- 1. HALAMAN PEMBUKA & LOGIN                             -->
+    <!-- ====================================================== -->
+    <section id="view-login" class="flex-1 flex flex-col items-center justify-center p-4 sm:p-6 animate-view">
+      <div class="w-full max-w-2xl">
+        <!-- Logo & Title -->
+        <div class="text-center mb-8">
+          <div class="inline-flex items-center justify-center w-24 h-24 sm:w-28 sm:h-28 rounded-full card-3d float-slow mb-4 relative">
+            <!-- Pastel Pink Heart & White Bow SVG 3D -->
+            <svg viewBox="0 0 100 100" class="w-16 h-16 sm:w-20 sm:h-20 drop-shadow-md">
+              <defs>
+                <linearGradient id="heartGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" style="stop-color:#FFD6EA;stop-opacity:1" />
+                  <stop offset="50%" style="stop-color:#F6B8D5;stop-opacity:1" />
+                  <stop offset="100%" style="stop-color:#D986B5;stop-opacity:1" />
+                </linearGradient>
+                <linearGradient id="bowGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+                  <stop offset="100%" style="stop-color:#FCE5F0;stop-opacity:1" />
+                </linearGradient>
+              </defs>
+              <!-- Heart -->
+              <path d="M50 86 C50 86 14 63 14 38 C14 23 26 14 38 14 C44.5 14 48.5 18 50 22 C51.5 18 55.5 14 62 14 C74 14 86 23 86 38 C86 63 50 86 50 86 Z" fill="url(#heartGrad)" stroke="#FFFFFF" stroke-width="2.5"/>
+              <!-- Glossy highlight on heart -->
+              <ellipse cx="32" cy="30" rx="8" ry="4" transform="rotate(-30 32 30)" fill="#FFFFFF" opacity="0.65"/>
+              <!-- White Bow on top -->
+              <path d="M50 24 C42 12 24 12 28 26 C30 32 42 30 50 25 Z" fill="url(#bowGrad)" stroke="#D986B5" stroke-width="1.5"/>
+              <path d="M50 24 C58 12 76 12 72 26 C70 32 58 30 50 25 Z" fill="url(#bowGrad)" stroke="#D986B5" stroke-width="1.5"/>
+              <path d="M48 25 L40 39 L47 36 L50 27 Z" fill="url(#bowGrad)" stroke="#D986B5" stroke-width="1.2"/>
+              <path d="M52 25 L60 39 L53 36 L50 27 Z" fill="url(#bowGrad)" stroke="#D986B5" stroke-width="1.2"/>
+              <circle cx="50" cy="24" r="4.5" fill="#FFFFFF" stroke="#D986B5" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <h1 class="text-3xl sm:text-5xl font-bold tracking-tight text-[#8F4470] drop-shadow-sm">
+            NIDA'S DAILY RULES
+          </h1>
+          <p class="text-sm sm:text-base font-semibold text-[#B56291] mt-2">
+            Be Responsible, Be Better Every Day ✨
+          </p>
+          <p class="text-xs text-[#9C5C80] mt-1 font-medium">
+            Family Discipline • Daily Responsibility • Personal Growth
+          </p>
+        </div>
+
+        <!-- Account Selection Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-6">
+          <!-- NIDA Card -->
+          <div id="select-nida" onclick="selectLoginAccount('nida')" class="card-3d card-3d-hover p-6 cursor-pointer border-4 border-white text-center relative overflow-hidden">
+            <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-[#FCE5F0] to-[#F6B8D5] flex items-center justify-center text-3xl shadow-inner border border-white mb-3">
+              🎀
+            </div>
+            <h2 class="text-xl font-bold text-[#8F4470]">NIDA</h2>
+            <p class="text-sm text-[#B56291] font-medium">Personal Dashboard</p>
+            <div class="mt-3 inline-block px-3 py-1 rounded-full text-xs font-semibold badge-glossy text-[#8F4470]">
+              Sandi awal: nida123
+            </div>
+          </div>
+
+          <!-- ADMIN Card -->
+          <div id="select-admin" onclick="selectLoginAccount('admin')" class="card-3d card-3d-hover p-6 cursor-pointer border-4 border-white text-center relative overflow-hidden">
+            <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-[#F6B8D5] to-[#D986B5] flex items-center justify-center text-3xl shadow-inner border border-white mb-3">
+              👑
+            </div>
+            <h2 class="text-xl font-bold text-[#8F4470]">ADMIN</h2>
+            <p class="text-sm text-[#B56291] font-medium">Kakak Dashboard</p>
+            <div class="mt-3 inline-block px-3 py-1 rounded-full text-xs font-semibold badge-glossy text-[#8F4470]">
+              Akses Private Kakak
+            </div>
+          </div>
+        </div>
+
+        <!-- Login Form Modal / Inline Panel -->
+        <div id="login-form-panel" class="card-3d p-6 hidden animate-view">
+          <div class="flex items-center justify-between mb-4">
+            <div class="flex items-center gap-3">
+              <span id="login-account-icon" class="text-2xl">🎀</span>
+              <div>
+                <h3 id="login-account-title" class="font-bold text-lg text-[#8F4470]">Masuk sebagai NIDA</h3>
+                <p class="text-xs text-[#B56291]">Masukkan kata sandi untuk melanjutkan</p>
+              </div>
+            </div>
+            <button onclick="cancelLoginSelection()" class="text-xs font-bold text-[#B56291] hover:text-[#8F4470] px-2 py-1">Ganti Akun</button>
+          </div>
+          <form onsubmit="handleLogin(event)" class="flex flex-col sm:flex-row gap-3">
+            <input type="password" id="login-password" placeholder="Masukkan kata sandi..." class="input-3d px-4 py-3 flex-1 font-medium" required />
+            <button type="submit" class="btn-3d btn-3d-pink px-6 py-3">
+              Masuk 🚀
+            </button>
+          </form>
+          <p id="login-error" class="text-xs font-bold text-rose-500 mt-2 hidden"></p>
+        </div>
+
+        <p class="text-center text-[11px] text-[#9C5C80] mt-6">
+          💾 Semua data tersimpan otomatis di browser ini (localStorage) &amp; tersinkronisasi antara akun Nida dan Admin.
+        </p>
+      </div>
+    </section>
+
+    <!-- ====================================================== -->
+    <!-- 2. DASHBOARD NIDA                                      -->
+    <!-- ====================================================== -->
+    <section id="view-nida" class="hidden flex-1 flex flex-col pb-12 animate-view">
+      <!-- Top Header -->
+      <header class="sticky top-0 z-40 px-4 pt-3 pb-2 bg-[#FCE5F0]/80 backdrop-blur-md border-b border-white/70">
+        <div class="max-w-6xl mx-auto flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-[#FFFFFF] to-[#F6B8D5] flex items-center justify-center text-2xl shadow-md border-2 border-white">
+              🎀
+            </div>
+            <div>
+              <h1 class="text-lg sm:text-xl font-bold text-[#8F4470] leading-tight">Hello, Nida! 🎀</h1>
+              <p class="text-xs font-semibold text-[#B56291]">Let's make today better.</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="hidden sm:inline-flex items-center px-3 py-1 rounded-full text-xs font-bold badge-glossy text-[#8F4470]" id="nida-today-date"></span>
+            <button onclick="logout()" class="btn-3d btn-3d-soft px-3.5 py-2 text-xs sm:text-sm">
+              🚪 Keluar
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main class="max-w-6xl w-full mx-auto px-4 mt-5 flex-1">
+        <!-- Summary Cards -->
+        <div class="grid grid-cols-3 gap-3 sm:gap-4 mb-5">
+          <div class="card-3d p-3.5 sm:p-5 text-center">
+            <div class="text-2xl sm:text-3xl font-bold text-[#8F4470]" id="nida-stat-rules">0</div>
+            <div class="text-[11px] sm:text-xs font-bold text-[#B56291] mt-1">Daily Rules</div>
+          </div>
+          <div class="card-3d p-3.5 sm:p-5 text-center">
+            <div class="text-2xl sm:text-3xl font-bold text-[#8F4470]" id="nida-stat-achievements">0</div>
+            <div class="text-[11px] sm:text-xs font-bold text-[#B56291] mt-1">Achievements</div>
+          </div>
+          <div class="card-3d p-3.5 sm:p-5 text-center">
+            <div class="text-2xl sm:text-3xl font-bold text-[#D986B5]" id="nida-stat-progress">0%</div>
+            <div class="text-[11px] sm:text-xs font-bold text-[#B56291] mt-1">Progres Hari Ini</div>
+          </div>
+        </div>
+
+        <!-- Aturan Paling Penting Highlight -->
+        <div class="card-3d p-4 sm:p-5 mb-5 border-2 border-[#F6B8D5] bg-gradient-to-r from-[#FFF8FC] via-[#FCE5F0] to-[#FFF8FC]">
+          <div class="flex items-start gap-3">
+            <div class="text-2xl sm:text-3xl shrink-0">💖</div>
+            <div>
+              <h2 class="text-sm sm:text-base font-bold text-[#8F4470]">Aturan Paling Penting</h2>
+              <p class="text-xs sm:text-sm text-[#592C47] mt-1 leading-relaxed font-medium">
+                "Tidak mondok bukan berarti bebas dari aturan. Di rumah pun tetap harus belajar mandiri, disiplin, dekat dengan Allah, menghormati orang tua, dan punya tanggung jawab."
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Navigation Menu Tabs -->
+        <div class="flex gap-2 overflow-x-auto pb-3 mb-5 no-scrollbar">
+          <button onclick="switchNidaTab('rules')" data-tab="rules" class="nida-tab btn-3d btn-3d-soft px-4 py-2.5 text-xs sm:text-sm shrink-0 nav-tab-active">✅ My Rules</button>
+          <button onclick="switchNidaTab('schedule')" data-tab="schedule" class="nida-tab btn-3d btn-3d-soft px-4 py-2.5 text-xs sm:text-sm shrink-0">📅 Schedule</button>
+          <button onclick="switchNidaTab('reports')" data-tab="reports" class="nida-tab btn-3d btn-3d-soft px-4 py-2.5 text-xs sm:text-sm shrink-0">📊 Reports</button>
+          <button onclick="switchNidaTab('achievements')" data-tab="achievements" class="nida-tab btn-3d btn-3d-soft px-4 py-2.5 text-xs sm:text-sm shrink-0">🏆 Achievements</button>
+          <button onclick="switchNidaTab('mood')" data-tab="mood" class="nida-tab btn-3d btn-3d-soft px-4 py-2.5 text-xs sm:text-sm shrink-0">😊 Mood Diary</button>
+          <button onclick="switchNidaTab('money')" data-tab="money" class="nida-tab btn-3d btn-3d-soft px-4 py-2.5 text-xs sm:text-sm shrink-0">💰 Money Tracker</button>
+          <button onclick="switchNidaTab('notes')" data-tab="notes" class="nida-tab btn-3d btn-3d-soft px-4 py-2.5 text-xs sm:text-sm shrink-0">💌 Sister Notes</button>
+          <button onclick="switchNidaTab('contact')" data-tab="contact" class="nida-tab btn-3d btn-3d-soft px-4 py-2.5 text-xs sm:text-sm shrink-0">📞 Kontak Darurat</button>
+        </div>
+
+        <!-- TAB: My Rules (Daily Checklist) -->
+        <div id="nida-tab-rules" class="nida-tab-content animate-view">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+            <div>
+              <h2 class="text-lg font-bold text-[#8F4470]">Daily Checklist (6 Kategori)</h2>
+              <p class="text-xs text-[#B56291]">Pilih <b>✓ Terlaksana</b> atau <b>✕ Tidak</b> untuk setiap aturan. Jika Tidak, wajib isi alasan.</p>
+            </div>
+            <div class="flex items-center gap-2">
+              <span id="checklist-status-badge" class="badge-glossy px-3 py-1.5 rounded-full text-xs font-bold text-[#8F4470]">0 / 0 Diisi</span>
+            </div>
+          </div>
+
+          <div id="nida-rules-container" class="space-y-4"></div>
+
+          <div class="card-3d p-5 mt-6 text-center">
+            <p class="text-xs sm:text-sm text-[#592C47] font-medium mb-3" id="submit-report-hint">
+              Lengkapi semua status aturan hari ini untuk mengirim laporan ke Admin (Kakak).
+            </p>
+            <button onclick="submitDailyReport()" id="btn-submit-report" class="btn-3d btn-3d-pink px-8 py-3.5 text-sm sm:text-base w-full sm:w-auto">
+              💾 Simpan / Kirim Laporan Harian
+            </button>
+          </div>
+        </div>
+
+        <!-- TAB: Daily Schedule -->
+        <div id="nida-tab-schedule" class="nida-tab-content hidden animate-view">
+          <div class="card-3d p-5 mb-4">
+            <h2 class="text-lg font-bold text-[#8F4470] mb-3">📅 Tambah Jadwal Harian</h2>
+            <form onsubmit="addSchedule(event)" class="grid grid-cols-1 sm:grid-cols-4 gap-3">
+              <input type="time" id="sched-time" class="input-3d px-3 py-2.5 text-sm font-semibold" required />
+              <input type="text" id="sched-title" placeholder="Kegiatan (misal: Belajar Matematika)" class="input-3d px-4 py-2.5 text-sm sm:col-span-2" required />
+              <button type="submit" class="btn-3d btn-3d-pink py-2.5 text-sm">+ Tambah</button>
+            </form>
+          </div>
+          <div id="nida-schedule-list" class="space-y-2.5"></div>
+        </div>
+
+        <!-- TAB: Daily & Weekly Report -->
+        <div id="nida-tab-reports" class="nida-tab-content hidden animate-view">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+            <div class="card-3d p-5">
+              <h2 class="text-lg font-bold text-[#8F4470] mb-3">📈 Laporan 7 Hari Terakhir</h2>
+              <div id="nida-weekly-chart" class="flex items-end justify-between gap-2 h-44 pt-4 px-2"></div>
+            </div>
+            <div class="card-3d p-5">
+              <h2 class="text-lg font-bold text-[#8F4470] mb-3">📝 Ringkasan Laporan Hari Ini</h2>
+              <div id="nida-daily-summary" class="space-y-3 text-sm"></div>
+            </div>
+          </div>
+          <div class="card-3d p-5 mt-5">
+            <h2 class="text-lg font-bold text-[#8F4470] mb-3">📚 Riwayat Laporan Terkirim</h2>
+            <div id="nida-history-list" class="space-y-3"></div>
+          </div>
+        </div>
+
+        <!-- TAB: Achievements -->
+        <div id="nida-tab-achievements" class="nida-tab-content hidden animate-view">
+          <div class="card-3d p-5 mb-4">
+            <h2 class="text-lg font-bold text-[#8F4470]">🏆 Achievements &amp; Reward System</h2>
+            <p class="text-xs text-[#B56291]">Kumpulkan badge otomatis dengan konsisten menjalankan aturan setiap hari!</p>
+          </div>
+          <div id="nida-achievements-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+        </div>
+
+        <!-- TAB: Mood Diary -->
+        <div id="nida-tab-mood" class="nida-tab-content hidden animate-view">
+          <div class="card-3d p-5 mb-5">
+            <h2 class="text-lg font-bold text-[#8F4470] mb-3">😊 Mood Diary Hari Ini</h2>
+            <form onsubmit="addMood(event)" class="space-y-4">
+              <div>
+                <p class="text-xs font-bold text-[#B56291] mb-2">Bagaimana perasaan Nida hari ini?</p>
+                <div class="flex flex-wrap gap-2" id="mood-emoji-picker">
+                  <button type="button" onclick="selectMoodEmoji('😊')" class="mood-btn btn-3d btn-3d-soft px-4 py-2 text-2xl nav-tab-active" data-emoji="😊">😊</button>
+                  <button type="button" onclick="selectMoodEmoji('🥰')" class="mood-btn btn-3d btn-3d-soft px-4 py-2 text-2xl" data-emoji="🥰">🥰</button>
+                  <button type="button" onclick="selectMoodEmoji('😌')" class="mood-btn btn-3d btn-3d-soft px-4 py-2 text-2xl" data-emoji="😌">😌</button>
+                  <button type="button" onclick="selectMoodEmoji('😔')" class="mood-btn btn-3d btn-3d-soft px-4 py-2 text-2xl" data-emoji="😔">😔</button>
+                  <button type="button" onclick="selectMoodEmoji('😤')" class="mood-btn btn-3d btn-3d-soft px-4 py-2 text-2xl" data-emoji="😤">😤</button>
+                  <button type="button" onclick="selectMoodEmoji('😴')" class="mood-btn btn-3d btn-3d-soft px-4 py-2 text-2xl" data-emoji="😴">😴</button>
+                </div>
+              </div>
+              <textarea id="mood-note" rows="3" placeholder="Ceritakan perasaan atau kejadian hari ini..." class="input-3d w-full p-3 text-sm" required></textarea>
+              <button type="submit" class="btn-3d btn-3d-pink px-6 py-2.5 text-sm">Simpan Catatan Mood 💌</button>
+            </form>
+          </div>
+          <div id="nida-mood-list" class="space-y-3"></div>
+        </div>
+
+        <!-- TAB: Money Tracker -->
+        <div id="nida-tab-money" class="nida-tab-content hidden animate-view">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-5">
+            <div class="card-3d p-4 text-center">
+              <div class="text-xs font-bold text-emerald-600">Total Pemasukan</div>
+              <div class="text-xl font-bold text-emerald-700 mt-1" id="money-income">Rp 0</div>
+            </div>
+            <div class="card-3d p-4 text-center">
+              <div class="text-xs font-bold text-rose-500">Total Pengeluaran</div>
+              <div class="text-xl font-bold text-rose-600 mt-1" id="money-expense">Rp 0</div>
+            </div>
+            <div class="card-3d p-4 text-center bg-gradient-to-br from-[#FFF8FC] to-[#FCE5F0]">
+              <div class="text-xs font-bold text-[#8F4470]">Saldo Saat Ini</div>
+              <div class="text-xl font-bold text-[#8F4470] mt-1" id="money-balance">Rp 0</div>
+            </div>
+          </div>
+          <div class="card-3d p-5 mb-5">
+            <h2 class="text-lg font-bold text-[#8F4470] mb-3">💰 Catat Uang Jajan</h2>
+            <form onsubmit="addMoney(event)" class="grid grid-cols-1 sm:grid-cols-4 gap-3">
+              <select id="money-type" class="input-3d px-3 py-2.5 text-sm font-semibold">
+                <option value="in">➕ Pemasukan</option>
+                <option value="out">➖ Pengeluaran</option>
+              </select>
+              <input type="text" id="money-desc" placeholder="Keterangan (misal: Jajan sekolah)" class="input-3d px-3 py-2.5 text-sm" required />
+              <input type="number" id="money-amount" placeholder="Nominal (Rp)" min="100" class="input-3d px-3 py-2.5 text-sm" required />
+              <button type="submit" class="btn-3d btn-3d-pink py-2.5 text-sm">Simpan</button>
+            </form>
+          </div>
+          <div id="nida-money-list" class="space-y-2.5"></div>
+        </div>
+
+        <!-- TAB: Sister Notes -->
+        <div id="nida-tab-notes" class="nida-tab-content hidden animate-view">
+          <div class="card-3d p-5 mb-4">
+            <h2 class="text-lg font-bold text-[#8F4470]">💌 Sister Notes (Pesan dari Kakak)</h2>
+            <p class="text-xs text-[#B56291]">Pesan semangat, pengingat, dan nasihat sayang dari Admin (Kakak).</p>
+          </div>
+          <div id="nida-notes-list" class="space-y-3"></div>
+        </div>
+
+        <!-- TAB: Emergency Contact -->
+        <div id="nida-tab-contact" class="nida-tab-content hidden animate-view">
+          <div class="card-3d p-5 mb-4">
+            <h2 class="text-lg font-bold text-[#8F4470]">📞 Kontak Darurat Keluarga</h2>
+            <p class="text-xs text-[#B56291]">Hubungi orang tua atau kakak kapan saja jika butuh bantuan atau izin.</p>
+          </div>
+          <div id="nida-contact-list" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+        </div>
+      </main>
+    </section>
+
+    <!-- ====================================================== -->
+    <!-- 3. DASHBOARD ADMIN (KAKAK)                             -->
+    <!-- ====================================================== -->
+    <section id="view-admin" class="hidden flex-1 flex flex-col pb-12 animate-view">
+      <header class="sticky top-0 z-40 px-4 pt-3 pb-2 bg-[#FCE5F0]/80 backdrop-blur-md border-b border-white/70">
+        <div class="max-w-6xl mx-auto flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-[#F6B8D5] to-[#D986B5] flex items-center justify-center text-2xl shadow-md border-2 border-white">
+              👑
+            </div>
+            <div>
+              <div class="flex items-center gap-2">
+                <h1 class="text-lg sm:text-xl font-bold text-[#8F4470] leading-tight">Admin Control Center</h1>
+                <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-[#8F4470] text-white">PRIVATE</span>
+              </div>
+              <p class="text-xs font-semibold text-[#B56291]">Pusat pengelolaan akun Nida</p>
+            </div>
+          </div>
+          <button onclick="logout()" class="btn-3d btn-3d-soft px-3.5 py-2 text-xs sm:text-sm">
+            🚪 Keluar
+          </button>
+        </div>
+      </header>
+
+      <main class="max-w-6xl w-full mx-auto px-4 mt-5 flex-1">
+        <!-- Admin Menu Tabs -->
+        <div class="flex gap-2 overflow-x-auto pb-3 mb-5 no-scrollbar">
+          <button onclick="switchAdminTab('violations')" data-tab="violations" class="admin-tab btn-3d btn-3d-soft px-4 py-2.5 text-xs sm:text-sm shrink-0 nav-tab-active">⚠️ Violation Log</button>
+          <button onclick="switchAdminTab('progress')" data-tab="progress" class="admin-tab btn-3d btn-3d-soft px-4 py-2.5 text-xs sm:text-sm shrink-0">📊 Progress &amp; Evaluasi</button>
+          <button onclick="switchAdminTab('manage-rules')" data-tab="manage-rules" class="admin-tab btn-3d btn-3d-soft px-4 py-2.5 text-xs sm:text-sm shrink-0">🛠️ Manage Rules</button>
+          <button onclick="switchAdminTab('history')" data-tab="history" class="admin-tab btn-3d btn-3d-soft px-4 py-2.5 text-xs sm:text-sm shrink-0">🕒 Activity History</button>
+          <button onclick="switchAdminTab('admin-notes')" data-tab="admin-notes" class="admin-tab btn-3d btn-3d-soft px-4 py-2.5 text-xs sm:text-sm shrink-0">💌 Admin Notes</button>
+          <button onclick="switchAdminTab('settings')" data-tab="settings" class="admin-tab btn-3d btn-3d-soft px-4 py-2.5 text-xs sm:text-sm shrink-0">⚙️ Pengaturan</button>
+        </div>
+
+        <!-- ADMIN TAB: Violation Log -->
+        <div id="admin-tab-violations" class="admin-tab-content animate-view">
+          <div class="card-3d p-5 mb-5">
+            <h2 class="text-lg font-bold text-[#8F4470] mb-1">⚠️ Catatan Pelanggaran (Violation Log)</h2>
+            <p class="text-xs text-[#B56291] mb-4">Sistem ini mempertimbangkan alasan dan kondisi Nida, bukan otomatis menghukum setiap kali ada status tidak terlaksana.</p>
+            <form onsubmit="addViolation(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label class="text-xs font-bold text-[#8F4470] block mb-1">Tingkat Pelanggaran</label>
+                <select id="viol-level" class="input-3d w-full px-3 py-2.5 text-sm font-semibold">
+                  <option value="1">Tingkat 1 — Pengingat</option>
+                  <option value="2">Tingkat 2 — Teguran</option>
+                  <option value="3">Tingkat 3 — Evaluasi bersama Admin</option>
+                  <option value="4">Tingkat 4 — Penanganan bersama orang tua</option>
+                </select>
+              </div>
+              <div>
+                <label class="text-xs font-bold text-[#8F4470] block mb-1">Aturan / Kejadian</label>
+                <input type="text" id="viol-title" placeholder="Contoh: Lupa izin pulang terlambat" class="input-3d w-full px-3 py-2.5 text-sm" required />
+              </div>
+              <div class="sm:col-span-2">
+                <label class="text-xs font-bold text-[#8F4470] block mb-1">Alasan / Kondisi Nida &amp; Tindak Lanjut</label>
+                <textarea id="viol-reason" rows="2" placeholder="Tuliskan kondisi Nida dan pertimbangan bijak..." class="input-3d w-full p-3 text-sm" required></textarea>
+              </div>
+              <div class="sm:col-span-2">
+                <button type="submit" class="btn-3d btn-3d-pink px-6 py-2.5 text-sm">+ Catat ke Violation Log</button>
+              </div>
+            </form>
+          </div>
+          <div id="admin-violations-list" class="space-y-3"></div>
+        </div>
+
+        <!-- ADMIN TAB: Progress Report & Weekly Evaluation -->
+        <div id="admin-tab-progress" class="admin-tab-content hidden animate-view">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 mb-5">
+            <div class="card-3d p-5">
+              <h2 class="text-lg font-bold text-[#8F4470] mb-3">📊 Kepatuhan per Kategori</h2>
+              <div id="admin-category-progress" class="space-y-3"></div>
+            </div>
+            <div class="card-3d p-5">
+              <h2 class="text-lg font-bold text-[#8F4470] mb-3">📝 Evaluasi Mingguan (Admin)</h2>
+              <form onsubmit="addWeeklyEval(event)" class="space-y-3">
+                <input type="text" id="eval-week" placeholder="Periode (misal: Minggu ke-1 Januari)" class="input-3d w-full px-3 py-2.5 text-sm" required />
+                <textarea id="eval-note" rows="3" placeholder="Tuliskan apresiasi dan hal yang perlu ditingkatkan minggu depan..." class="input-3d w-full p-3 text-sm" required></textarea>
+                <button type="submit" class="btn-3d btn-3d-pink px-5 py-2.5 text-sm">Simpan Evaluasi Mingguan</button>
+              </form>
+            </div>
+          </div>
+          <div id="admin-eval-list" class="space-y-3"></div>
+        </div>
+
+        <!-- ADMIN TAB: Manage Rules -->
+        <div id="admin-tab-manage-rules" class="admin-tab-content hidden animate-view">
+          <div class="card-3d p-5 mb-5">
+            <h2 class="text-lg font-bold text-[#8F4470] mb-3">➕ Tambah Peraturan Baru</h2>
+            <form onsubmit="addRule(event)" class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <select id="rule-cat" class="input-3d px-3 py-2.5 text-sm font-semibold">
+                <option value="1">1. Ibadah</option>
+                <option value="2">2. Tanggung Jawab Rumah</option>
+                <option value="3">3. Sekolah</option>
+                <option value="4">4. Main &amp; Pergaulan</option>
+                <option value="5">5. Pakaian</option>
+                <option value="6">6. HP</option>
+              </select>
+              <input type="text" id="rule-text" placeholder="Isi peraturan baru..." class="input-3d px-3 py-2.5 text-sm sm:col-span-2" required />
+              <div class="sm:col-span-3">
+                <button type="submit" class="btn-3d btn-3d-pink px-6 py-2.5 text-sm">Tambah ke Daftar Aturan Nida</button>
+              </div>
+            </form>
+          </div>
+          <div id="admin-rules-list" class="space-y-4"></div>
+        </div>
+
+        <!-- ADMIN TAB: Activity History -->
+        <div id="admin-tab-history" class="admin-tab-content hidden animate-view">
+          <div class="card-3d p-5 mb-4">
+            <h2 class="text-lg font-bold text-[#8F4470]">🕒 Activity History (Riwayat Laporan Nida)</h2>
+            <p class="text-xs text-[#B56291]">Lihat semua laporan harian yang dikirim Nida lengkap dengan alasan jika tidak terlaksana.</p>
+          </div>
+          <div id="admin-history-list" class="space-y-4"></div>
+        </div>
+
+        <!-- ADMIN TAB: Admin Notes (Sister Notes) -->
+        <div id="admin-tab-admin-notes" class="admin-tab-content hidden animate-view">
+          <div class="card-3d p-5 mb-5">
+            <h2 class="text-lg font-bold text-[#8F4470] mb-3">💌 Kirim Pesan untuk Nida (Sister Notes)</h2>
+            <form onsubmit="addSisterNote(event)" class="space-y-3">
+              <textarea id="note-text" rows="3" placeholder="Tulis pesan semangat, pujian, atau pengingat lembut untuk Nida..." class="input-3d w-full p-3 text-sm" required></textarea>
+              <button type="submit" class="btn-3d btn-3d-pink px-6 py-2.5 text-sm">Kirim Pesan 💖</button>
+            </form>
+          </div>
+          <div id="admin-notes-list" class="space-y-3"></div>
+        </div>
+
+        <!-- ADMIN TAB: Settings -->
+        <div id="admin-tab-settings" class="admin-tab-content hidden animate-view">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <div class="card-3d p-5">
+              <h2 class="text-lg font-bold text-[#8F4470] mb-3">🔐 Ubah Kata Sandi</h2>
+              <form onsubmit="updatePasswords(event)" class="space-y-3">
+                <div>
+                  <label class="text-xs font-bold text-[#8F4470] block mb-1">Sandi Baru Nida</label>
+                  <input type="text" id="set-nida-pass" class="input-3d w-full px-3 py-2.5 text-sm" required />
+                </div>
+                <div>
+                  <label class="text-xs font-bold text-[#8F4470] block mb-1">Sandi Baru Admin</label>
+                  <input type="text" id="set-admin-pass" class="input-3d w-full px-3 py-2.5 text-sm" required />
+                </div>
+                <button type="submit" class="btn-3d btn-3d-pink px-5 py-2.5 text-sm">Simpan Sandi</button>
+              </form>
+            </div>
+            <div class="card-3d p-5">
+              <h2 class="text-lg font-bold text-[#8F4470] mb-3">📞 Tambah Kontak Darurat</h2>
+              <form onsubmit="addContact(event)" class="space-y-3 mb-4">
+                <input type="text" id="contact-name" placeholder="Nama (misal: Ibu / Ayah / Kakak)" class="input-3d w-full px-3 py-2.5 text-sm" required />
+                <input type="text" id="contact-phone" placeholder="Nomor HP (misal: 08123456789)" class="input-3d w-full px-3 py-2.5 text-sm" required />
+                <button type="submit" class="btn-3d btn-3d-soft px-5 py-2 text-sm">+ Tambah Kontak</button>
+              </form>
+              <div id="admin-contact-list" class="space-y-2"></div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </section>
+  </div>
+
+  <!-- ====================================================== -->
+  <!-- MODAL: WAJIB ISI ALASAN (Saat klik ✕ Tidak)            -->
+  <!-- ====================================================== -->
+  <div id="modal-reason" class="fixed inset-0 z-50 bg-[#592C47]/40 backdrop-blur-sm hidden items-center justify-center p-4">
+    <div class="card-3d w-full max-w-md p-6 animate-view">
+      <h3 class="text-lg font-bold text-[#8F4470] mb-1">📝 Alasan &amp; Kondisi</h3>
+      <p class="text-xs text-[#B56291] mb-3" id="modal-reason-rule-title"></p>
+      <form onsubmit="confirmNotDoneReason(event)" class="space-y-3">
+        <textarea id="modal-reason-input" rows="3" placeholder="Jelaskan alasan atau kondisi dengan jujur..." class="input-3d w-full p-3 text-sm" required></textarea>
+        <div class="flex justify-end gap-2">
+          <button type="button" onclick="closeReasonModal()" class="btn-3d btn-3d-soft px-4 py-2 text-sm">Batal</button>
+          <button type="submit" class="btn-3d btn-3d-rose px-5 py-2 text-sm">Simpan Alasan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ====================================================== -->
+  <!-- JAVASCRIPT LOGIC & LOCAL STORAGE                       -->
+  <!-- ====================================================== -->
+  <script>
+    const STORAGE_KEY = 'nidas_daily_rules_app_v1';
+
+    const CATEGORIES = {
+      1: { name: 'Ibadah', icon: '🕌', desc: 'Salat lima waktu, doa, mengaji, belajar agama.' },
+      2: { name: 'Tanggung Jawab Rumah', icon: '🏠', desc: 'Merapikan tempat tidur, membantu orang tua, menjaga barang.' },
+      3: { name: 'Sekolah', icon: '📚', desc: 'Belajar setiap hari, tugas, menjaga sikap.' },
+      4: { name: 'Main & Pergaulan', icon: '👭', desc: 'Izin sebelum pergi, memberi informasi tujuan dan waktu pulang.' },
+      5: { name: 'Pakaian', icon: '🧕', desc: 'Kerudung ketika keluar rumah sesuai kesepakatan keluarga dan berpakaian sopan.' },
+      6: { name: 'HP', icon: '📱', desc: 'Batas waktu HP dan konten sesuai umur.' }
+    };
+
+    const VIOLATION_LEVELS = {
+      1: { label: 'Pengingat', color: 'bg-sky-100 text-sky-700 border-sky-200' },
+      2: { label: 'Teguran', color: 'bg-amber-100 text-amber-700 border-amber-200' },
+      3: { label: 'Evaluasi bersama Admin', color: 'bg-orange-100 text-orange-700 border-orange-200' },
+      4: { label: 'Penanganan bersama orang tua', color: 'bg-rose-100 text-rose-700 border-rose-200' }
+    };
+
+    const DEFAULT_STATE = {
+      passwords: {
+        nida: 'nida123',
+        admin: 'admin123'
+      },
+      rules: [
+        { id: 101, cat: 1, text: 'Salat lima waktu tepat waktu & doa' },
+        { id: 102, cat: 1, text: 'Mengaji & belajar agama' },
+        { id: 201, cat: 2, text: 'Merapikan tempat tidur sendiri' },
+        { id: 202, cat: 2, text: 'Membantu pekerjaan rumah orang tua & menjaga barang' },
+        { id: 301, cat: 3, text: 'Belajar setiap hari & mengerjakan tugas sekolah' },
+        { id: 401, cat: 4, text: 'Izin sebelum pergi, memberi info tujuan & waktu pulang' },
+        { id: 501, cat: 5, text: 'Memakai kerudung saat keluar rumah & berpakaian sopan' },
+        { id: 601, cat: 6, text: 'Mematuhi batas waktu HP & menonton konten sesuai umur' }
+      ],
+      todayChecklist: {}, // { [ruleId]: { status: 'done'|'not_done', reason: '' } }
+      todayDate: getTodayStr(),
+      history: [], // [{ date, items: [{ ruleId, text, cat, status, reason }], doneCount, totalCount }]
+      schedule: [
+        { id: 1, time: '05:00', title: 'Salat Subuh & Mengaji', done: false },
+        { id: 2, time: '06:00', title: 'Rapikan Tempat Tidur & Sarapan', done: false },
+        { id: 3, time: '16:00', title: 'Bantu Orang Tua di Rumah', done: false },
+        { id: 4, time: '19:30', title: 'Belajar & Kerjakan Tugas Sekolah', done: false }
+      ],
+      moods: [
+        { id: 1, date: getTodayStr(), emoji: '😊', note: 'Semangat mulai hari yang baru dengan lebih disiplin!' }
+      ],
+      money: [
+        { id: 1, date: getTodayStr(), type: 'in', desc: 'Uang jajan mingguan', amount: 50000 }
+      ],
+      notes: [
+        { id: 1, date: getTodayStr(), text: 'Semangat terus ya Nida sayang! Kakak bangga kalau Nida mau belajar mandiri dan jujur setiap hari. 🎀💖' }
+      ],
+      violations: [],
+      weeklyEvals: [],
+      contacts: [
+        { id: 1, name: 'Ayah', phone: '081234567890' },
+        { id: 2, name: 'Ibu', phone: '081298765432' },
+        { id: 3, name: 'Kakak (Admin)', phone: '081355667788' }
+      ]
+    };
+
+    let state = loadState();
+    let selectedLoginRole = null;
+    let pendingReasonRuleId = null;
+    let selectedMoodEmoji = '😊';
+
+    function getTodayStr() {
+      const d = new Date();
+      return d.toISOString().split('T')[0];
+    }
+
+    function formatDisplayDate(dateStr) {
+      try {
+        const d = new Date(dateStr + 'T00:00:00');
+        return d.toLocaleDateString('id-ID', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' });
+      } catch {
+        return dateStr;
+      }
+    }
+
+    function formatRupiah(num) {
+      return 'Rp ' + Number(num || 0).toLocaleString('id-ID');
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return structuredClone(DEFAULT_STATE);
+        const parsed = JSON.parse(raw);
+        // Reset checklist if date changed
+        if (parsed.todayDate !== getTodayStr()) {
+          parsed.todayDate = getTodayStr();
+          parsed.todayChecklist = {};
+        }
+        return { ...structuredClone(DEFAULT_STATE), ...parsed };
+      } catch (e) {
+        return structuredClone(DEFAULT_STATE);
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {
+        showToast('Gagal menyimpan data ke browser.', 'error');
+      }
+    }
+
+    function showToast(msg, type = 'info') {
+      const container = document.getElementById('toast-container');
+      const el = document.createElement('div');
+      const bg = type === 'error'
+        ? 'bg-rose-500 text-white'
+        : type === 'success'
+        ? 'bg-emerald-500 text-white'
+        : 'bg-[#8F4470] text-white';
+      el.className = `${bg} px-4 py-3 rounded-2xl shadow-lg text-xs font-bold border border-white/40 animate-view pointer-events-auto`;
+      el.textContent = msg;
+      container.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = '0';
+        el.style.transition = 'opacity 0.3s ease';
+        setTimeout(() => el.remove(), 300);
+      }, 3000);
+    }
+
+    /* ============ LOGIN LOGIC ============ */
+    function selectLoginAccount(role) {
+      selectedLoginRole = role;
+      const panel = document.getElementById('login-form-panel');
+      const icon = document.getElementById('login-account-icon');
+      const title = document.getElementById('login-account-title');
+      const err = document.getElementById('login-error');
+      const input = document.getElementById('login-password');
+
+      err.classList.add('hidden');
+      input.value = '';
+      panel.classList.remove('hidden');
+
+      if (role === 'nida') {
+        icon.textContent = '🎀';
+        title.textContent = 'Masuk sebagai NIDA';
+        document.getElementById('select-nida').classList.add('ring-4', 'ring-[#D986B5]');
+        document.getElementById('select-admin').classList.remove('ring-4', 'ring-[#D986B5]');
+      } else {
+        icon.textContent = '👑';
+        title.textContent = 'Masuk sebagai ADMIN (Kakak)';
+        document.getElementById('select-admin').classList.add('ring-4', 'ring-[#D986B5]');
+        document.getElementById('select-nida').classList.remove('ring-4', 'ring-[#D986B5]');
+      }
+      setTimeout(() => input.focus(), 100);
+    }
+
+    function cancelLoginSelection() {
+      selectedLoginRole = null;
+      document.getElementById('login-form-panel').classList.add('hidden');
+      document.getElementById('select-nida').classList.remove('ring-4', 'ring-[#D986B5]');
+      document.getElementById('select-admin').classList.remove('ring-4', 'ring-[#D986B5]');
+    }
+
+    function handleLogin(e) {
+      e.preventDefault();
+      const pass = document.getElementById('login-password').value.trim();
+      const err = document.getElementById('login-error');
+
+      if (selectedLoginRole === 'nida') {
+        if (pass === state.passwords.nida) {
+          openNidaDashboard();
+        } else {
+          err.textContent = 'Sandi Nida belum tepat nih. Coba lagi ya! (Sandi awal: nida123)';
+          err.classList.remove('hidden');
+        }
+      } else if (selectedLoginRole === 'admin') {
+        if (pass === state.passwords.admin) {
+          openAdminDashboard();
+        } else {
+          err.textContent = 'Sandi Admin tidak sesuai. Silakan coba lagi!';
+          err.classList.remove('hidden');
+        }
+      }
+    }
+
+    function logout() {
+      document.getElementById('view-nida').classList.add('hidden');
+      document.getElementById('view-admin').classList.add('hidden');
+      document.getElementById('view-login').classList.remove('hidden');
+      cancelLoginSelection();
+    }
+
+    /* ============ NIDA DASHBOARD ============ */
+    function openNidaDashboard() {
+      document.getElementById('view-login').classList.add('hidden');
+      document.getElementById('view-admin').classList.add('hidden');
+      document.getElementById('view-nida').classList.remove('hidden');
+      document.getElementById('nida-today-date').textContent = formatDisplayDate(getTodayStr());
+      renderNidaAll();
+      switchNidaTab('rules');
+    }
+
+    function switchNidaTab(tab) {
+      document.querySelectorAll('.nida-tab-content').forEach(el => el.classList.add('hidden'));
+      document.querySelectorAll('.nida-tab').forEach(btn => btn.classList.remove('nav-tab-active'));
+      const content = document.getElementById(`nida-tab-${tab}`);
+      const activeBtn = document.querySelector(`.nida-tab[data-tab="${tab}"]`);
+      if (content) content.classList.remove('hidden');
+      if (activeBtn) activeBtn.classList.add('nav-tab-active');
+      if (tab === 'reports') renderNidaReports();
+      if (tab === 'achievements') renderNidaAchievements();
+    }
+
+    function computeAchievements() {
+      const totalReports = state.history.length;
+      const perfectDays = state.history.filter(h => h.totalCount > 0 && h.doneCount === h.totalCount).length;
+      const ibadahPerfect = state.history.filter(h => {
+        const ibadah = h.items.filter(i => i.cat === 1);
+        return ibadah.length > 0 && ibadah.every(i => i.status === 'done');
+      }).length;
+
+      return [
+        { title: 'Langkah Pertama', desc: 'Mengirim laporan harian pertama kali.', icon: '🌱', unlocked: totalReports >= 1 },
+        { title: 'Hari Pertama Sempurna', desc: 'Semua aturan terlaksana 100% dalam 1 hari.', icon: '🌟', unlocked: perfectDays >= 1 },
+        { title: 'Rajin Ibadah', desc: 'Seluruh aturan Ibadah terlaksana penuh.', icon: '🕌', unlocked: ibadahPerfect >= 1 },
+        { title: 'Disiplin 3 Hari', desc: 'Mengirim laporan selama 3 hari.', icon: '🔥', unlocked: totalReports >= 3 },
+        { title: 'Penulis Mood Aktif', desc: 'Mencatat minimal 2 Mood Diary.', icon: '💌', unlocked: state.moods.length >= 2 },
+        { title: 'Hemat Pangkal Kaya', desc: 'Mencatat transaksi di Money Tracker.', icon: '💰', unlocked: state.money.length >= 2 }
+      ];
+    }
+
+    function renderNidaAll() {
+      renderNidaRules();
+      renderNidaStats();
+      renderNidaSchedule();
+      renderNidaMoods();
+      renderNidaMoney();
+      renderNidaNotes();
+      renderNidaContacts();
+      renderNidaReports();
+      renderNidaAchievements();
+    }
+
+    function renderNidaStats() {
+      const totalRules = state.rules.length;
+      const doneCount = state.rules.filter(r => state.todayChecklist[r.id]?.status === 'done').length;
+      const pct = totalRules > 0 ? Math.round((doneCount / totalRules) * 100) : 0;
+      const unlockedAch = computeAchievements().filter(a => a.unlocked).length;
+
+      document.getElementById('nida-stat-rules').textContent = totalRules;
+      document.getElementById('nida-stat-achievements').textContent = unlockedAch;
+      document.getElementById('nida-stat-progress').textContent = `${pct}%`;
+    }
+
+    function renderNidaRules() {
+      const container = document.getElementById('nida-rules-container');
+      container.innerHTML = '';
+
+      let filledCount = 0;
+      state.rules.forEach(r => {
+        if (state.todayChecklist[r.id]?.status) filledCount++;
+      });
+
+      document.getElementById('checklist-status-badge').textContent = `${filledCount} / ${state.rules.length} Diisi`;
+
+      Object.entries(CATEGORIES).forEach(([catId, catInfo]) => {
+        const catRules = state.rules.filter(r => String(r.cat) === String(catId));
+        if (catRules.length === 0) return;
+
+        const card = document.createElement('div');
+        card.className = 'card-3d p-4 sm:p-5';
+        card.innerHTML = `
+          <div class="flex items-center gap-2.5 mb-3 pb-2 border-b border-[#FCE5F0]">
+            <span class="text-2xl">${catInfo.icon}</span>
+            <div>
+              <h3 class="font-bold text-[#8F4470] text-sm sm:text-base">${catId}. ${catInfo.name}</h3>
+              <p class="text-[11px] text-[#B56291]">${catInfo.desc}</p>
+            </div>
+          </div>
+          <div class="space-y-3">
+            ${catRules.map(r => {
+              const entry = state.todayChecklist[r.id];
+              const isDone = entry?.status === 'done';
+              const isNotDone = entry?.status === 'not_done';
+              return `
+                <div class="p-3 rounded-2xl bg-[#FFF8FC] border border-[#F6B8D5]/70 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                  <div class="flex-1">
+                    <div class="font-semibold text-sm text-[#592C47]">${r.text}</div>
+                    ${isNotDone && entry.reason ? `<div class="text-xs text-rose-600 mt-1 font-medium">📝 Alasan: ${entry.reason}</div>` : ''}
+                  </div>
+                  <div class="flex items-center gap-2 shrink-0">
+                    <button onclick="markRuleDone(${r.id})" class="btn-3d px-3.5 py-2 text-xs ${isDone ? 'btn-3d-green ring-2 ring-emerald-600' : 'btn-3d-soft'}">
+                      ✓ Terlaksana
+                    </button>
+                    <button onclick="openReasonModal(${r.id})" class="btn-3d px-3.5 py-2 text-xs ${isNotDone ? 'btn-3d-rose ring-2 ring-rose-600' : 'btn-3d-soft'}">
+                      ✕ Tidak
+                    </button>
+                  </div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    function markRuleDone(ruleId) {
+      state.todayChecklist[ruleId] = { status: 'done', reason: '' };
+      saveState();
+      renderNidaRules();
+      renderNidaStats();
+      showToast('Yeay! Aturan ditandai Terlaksana ✓', 'success');
+    }
+
+    function openReasonModal(ruleId) {
+      const rule = state.rules.find(r => r.id === ruleId);
+      if (!rule) return;
+      pendingReasonRuleId = ruleId;
+      document.getElementById('modal-reason-rule-title').textContent = `Aturan: "${rule.text}"`;
+      document.getElementById('modal-reason-input').value = state.todayChecklist[ruleId]?.reason || '';
+      const modal = document.getElementById('modal-reason');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      setTimeout(() => document.getElementById('modal-reason-input').focus(), 100);
+    }
+
+    function closeReasonModal() {
+      pendingReasonRuleId = null;
+      const modal = document.getElementById('modal-reason');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function confirmNotDoneReason(e) {
+      e.preventDefault();
+      const reason = document.getElementById('modal-reason-input').value.trim();
+      if (!reason || !pendingReasonRuleId) return;
+      state.todayChecklist[pendingReasonRuleId] = { status: 'not_done', reason };
+      saveState();
+      closeReasonModal();
+      renderNidaRules();
+      renderNidaStats();
+      showToast('Status & alasan tersimpan. Terima kasih sudah jujur!', 'info');
+    }
+
+    function submitDailyReport() {
+      const unanswered = state.rules.filter(r => !state.todayChecklist[r.id]?.status);
+      if (unanswered.length > 0) {
+        showToast(`Masih ada ${unanswered.length} aturan yang belum ditentukan statusnya.`, 'error');
+        return;
+      }
+      const items = state.rules.map(r => ({
+        ruleId: r.id,
+        cat: r.cat,
+        text: r.text,
+        status: state.todayChecklist[r.id].status,
+        reason: state.todayChecklist[r.id].reason || ''
+      }));
+      const doneCount = items.filter(i => i.status === 'done').length;
+      const existingIdx = state.history.findIndex(h => h.date === getTodayStr());
+      const reportObj = { date: getTodayStr(), items, doneCount, totalCount: items.length };
+
+      if (existingIdx >= 0) {
+        state.history[existingIdx] = reportObj;
+      } else {
+        state.history.unshift(reportObj);
+      }
+      saveState();
+      renderNidaStats();
+      renderNidaReports();
+      renderNidaAchievements();
+      showToast('Laporan harian berhasil dikirim ke Admin (Kakak)! 🎀', 'success');
+    }
+
+    /* Schedule */
+    function addSchedule(e) {
+      e.preventDefault();
+      const time = document.getElementById('sched-time').value;
+      const title = document.getElementById('sched-title').value.trim();
+      if (!time || !title) return;
+      state.schedule.push({ id: Date.now(), time, title, done: false });
+      state.schedule.sort((a, b) => a.time.localeCompare(b.time));
+      saveState();
+      document.getElementById('sched-title').value = '';
+      renderNidaSchedule();
+      showToast('Jadwal berhasil ditambahkan!', 'success');
+    }
+
+    function toggleSchedule(id) {
+      const s = state.schedule.find(x => x.id === id);
+      if (s) s.done = !s.done;
+      saveState();
+      renderNidaSchedule();
+    }
+
+    function deleteSchedule(id) {
+      state.schedule = state.schedule.filter(x => x.id !== id);
+      saveState();
+      renderNidaSchedule();
+    }
+
+    function renderNidaSchedule() {
+      const list = document.getElementById('nida-schedule-list');
+      if (state.schedule.length === 0) {
+        list.innerHTML = `<div class="card-3d p-5 text-center text-sm text-[#B56291]">Belum ada jadwal harian. Yuk tambahkan!</div>`;
+        return;
+      }
+      list.innerHTML = state.schedule.map(s => `
+        <div class="card-3d p-3.5 flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <input type="checkbox" ${s.done ? 'checked' : ''} onchange="toggleSchedule(${s.id})" class="w-5 h-5 accent-[#D986B5] cursor-pointer rounded" />
+            <span class="px-2.5 py-1 rounded-xl text-xs font-bold bg-[#FCE5F0] text-[#8F4470]">${s.time}</span>
+            <span class="text-sm font-semibold ${s.done ? 'line-through text-[#B56291]' : 'text-[#592C47]'}">${s.title}</span>
+          </div>
+          <button onclick="deleteSchedule(${s.id})" class="text-xs font-bold text-rose-400 hover:text-rose-600 px-2">Hapus</button>
+        </div>
+      `).join('');
+    }
+
+    /* Reports */
+    function renderNidaReports() {
+      const chart = document.getElementById('nida-weekly-chart');
+      const last7 = state.history.slice(0, 7).reverse();
+      if (last7.length === 0) {
+        chart.innerHTML = `<div class="w-full text-center text-xs text-[#B56291] self-center">Belum ada laporan mingguan terkirim.</div>`;
+      } else {
+        chart.innerHTML = last7.map(h => {
+          const pct = h.totalCount > 0 ? Math.round((h.doneCount / h.totalCount) * 100) : 0;
+          const shortDate = h.date.slice(5);
+          return `
+            <div class="flex-1 flex flex-col items-center gap-1 h-full justify-end">
+              <span class="text-[10px] font-bold text-[#8F4470]">${pct}%</span>
+              <div class="w-full max-w-[36px] rounded-t-xl bg-gradient-to-t from-[#D986B5] to-[#F6B8D5] shadow-md transition-all" style="height: ${Math.max(pct, 8)}%"></div>
+              <span class="text-[10px] text-[#B56291] font-semibold">${shortDate}</span>
+            </div>
+          `;
+        }).join('');
+      }
+
+      const summary = document.getElementById('nida-daily-summary');
+      const done = state.rules.filter(r => state.todayChecklist[r.id]?.status === 'done').length;
+      const notDone = state.rules.filter(r => state.todayChecklist[r.id]?.status === 'not_done').length;
+      const pending = state.rules.length - done - notDone;
+      summary.innerHTML = `
+        <div class="flex justify-between p-2.5 rounded-xl bg-emerald-50 text-emerald-700 font-bold"><span>✓ Terlaksana</span><span>${done} aturan</span></div>
+        <div class="flex justify-between p-2.5 rounded-xl bg-rose-50 text-rose-700 font-bold"><span>✕ Tidak Terlaksana</span><span>${notDone} aturan</span></div>
+        <div class="flex justify-between p-2.5 rounded-xl bg-[#FCE5F0] text-[#8F4470] font-bold"><span>⏳ Belum Diisi</span><span>${pending} aturan</span></div>
+      `;
+
+      const histList = document.getElementById('nida-history-list');
+      if (state.history.length === 0) {
+        histList.innerHTML = `<div class="text-xs text-[#B56291]">Belum ada laporan terkirim.</div>`;
+      } else {
+        histList.innerHTML = state.history.map(h => `
+          <div class="p-3.5 rounded-2xl bg-[#FFF8FC] border border-[#F6B8D5]">
+            <div class="flex justify-between items-center font-bold text-sm text-[#8F4470]">
+              <span>📅 ${formatDisplayDate(h.date)}</span>
+              <span>${h.doneCount}/${h.totalCount} Terlaksana</span>
+            </div>
+          </div>
+        `).join('');
+      }
+    }
+
+    /* Achievements */
+    function renderNidaAchievements() {
+      const grid = document.getElementById('nida-achievements-grid');
+      const list = computeAchievements();
+      grid.innerHTML = list.map(a => `
+        <div class="card-3d p-4 text-center ${a.unlocked ? 'border-2 border-[#D986B5]' : 'opacity-65 grayscale'}">
+          <div class="text-4xl mb-2">${a.icon}</div>
+          <h3 class="font-bold text-sm text-[#8F4470]">${a.title}</h3>
+          <p class="text-xs text-[#B56291] mt-1">${a.desc}</p>
+          <div class="mt-3 inline-block px-3 py-1 rounded-full text-[10px] font-bold ${a.unlocked ? 'bg-emerald-100 text-emerald-700' : 'bg-[#FCE5F0] text-[#8F4470]'}">
+            ${a.unlocked ? '✓ Tercapai' : '🔒 Terkunci'}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    /* Mood Diary */
+    function selectMoodEmoji(emoji) {
+      selectedMoodEmoji = emoji;
+      document.querySelectorAll('.mood-btn').forEach(b => {
+        b.classList.toggle('nav-tab-active', b.dataset.emoji === emoji);
+      });
+    }
+
+    function addMood(e) {
+      e.preventDefault();
+      const note = document.getElementById('mood-note').value.trim();
+      if (!note) return;
+      state.moods.unshift({ id: Date.now(), date: getTodayStr(), emoji: selectedMoodEmoji, note });
+      saveState();
+      document.getElementById('mood-note').value = '';
+      renderNidaMoods();
+      renderNidaStats();
+      showToast('Mood Diary tersimpan! 😊', 'success');
+    }
+
+    function renderNidaMoods() {
+      const list = document.getElementById('nida-mood-list');
+      list.innerHTML = state.moods.map(m => `
+        <div class="card-3d p-4 flex items-start gap-3">
+          <div class="text-3xl">${m.emoji}</div>
+          <div class="flex-1">
+            <div class="text-[11px] font-bold text-[#B56291]">${formatDisplayDate(m.date)}</div>
+            <p class="text-sm text-[#592C47] font-medium mt-0.5">${m.note}</p>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    /* Money Tracker */
+    function addMoney(e) {
+      e.preventDefault();
+      const type = document.getElementById('money-type').value;
+      const desc = document.getElementById('money-desc').value.trim();
+      const amount = Number(document.getElementById('money-amount').value);
+      if (!desc || !amount) return;
+      state.money.unshift({ id: Date.now(), date: getTodayStr(), type, desc, amount });
+      saveState();
+      document.getElementById('money-desc').value = '';
+      document.getElementById('money-amount').value = '';
+      renderNidaMoney();
+      renderNidaStats();
+      showToast('Catatan uang jajan tersimpan!', 'success');
+    }
+
+    function renderNidaMoney() {
+      const inc = state.money.filter(m => m.type === 'in').reduce((s, m) => s + m.amount, 0);
+      const exp = state.money.filter(m => m.type === 'out').reduce((s, m) => s + m.amount, 0);
+      document.getElementById('money-income').textContent = formatRupiah(inc);
+      document.getElementById('money-expense').textContent = formatRupiah(exp);
+      document.getElementById('money-balance').textContent = formatRupiah(inc - exp);
+
+      const list = document.getElementById('nida-money-list');
+      list.innerHTML = state.money.map(m => `
+        <div class="card-3d p-3.5 flex items-center justify-between">
+          <div>
+            <div class="text-sm font-bold text-[#592C47]">${m.desc}</div>
+            <div class="text-[11px] text-[#B56291]">${formatDisplayDate(m.date)}</div>
+          </div>
+          <div class="text-sm font-bold ${m.type === 'in' ? 'text-emerald-600' : 'text-rose-500'}">
+            ${m.type === 'in' ? '+' : '-'} ${formatRupiah(m.amount)}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    /* Sister Notes & Contacts */
+    function renderNidaNotes() {
+      const list = document.getElementById('nida-notes-list');
+      if (state.notes.length === 0) {
+        list.innerHTML = `<div class="card-3d p-5 text-sm text-[#B56291]">Belum ada pesan dari Kakak.</div>`;
+        return;
+      }
+      list.innerHTML = state.notes.map(n => `
+        <div class="card-3d p-4 border-l-4 border-[#D986B5]">
+          <div class="text-[11px] font-bold text-[#B56291] mb-1">💌 ${formatDisplayDate(n.date)}</div>
+          <p class="text-sm text-[#592C47] font-medium leading-relaxed">${n.text}</p>
+        </div>
+      `).join('');
+    }
+
+    function renderNidaContacts() {
+      const list = document.getElementById('nida-contact-list');
+      list.innerHTML = state.contacts.map(c => `
+        <div class="card-3d p-4 flex items-center justify-between">
+          <div>
+            <div class="font-bold text-[#8F4470]">${c.name}</div>
+            <div class="text-xs text-[#B56291] font-semibold">${c.phone}</div>
+          </div>
+          <a href="tel:${c.phone}" class="btn-3d btn-3d-pink px-4 py-2 text-xs">📞 Hubungi</a>
+        </div>
+      `).join('');
+    }
+
+    /* ============ ADMIN DASHBOARD ============ */
+    function openAdminDashboard() {
+      document.getElementById('view-login').classList.add('hidden');
+      document.getElementById('view-nida').classList.add('hidden');
+      document.getElementById('view-admin').classList.remove('hidden');
+      renderAdminAll();
+      switchAdminTab('violations');
+    }
+
+    function switchAdminTab(tab) {
+      document.querySelectorAll('.admin-tab-content').forEach(el => el.classList.add('hidden'));
+      document.querySelectorAll('.admin-tab').forEach(btn => btn.classList.remove('nav-tab-active'));
+      const content = document.getElementById(`admin-tab-${tab}`);
+      const activeBtn = document.querySelector(`.admin-tab[data-tab="${tab}"]`);
+      if (content) content.classList.remove('hidden');
+      if (activeBtn) activeBtn.classList.add('nav-tab-active');
+    }
+
+    function renderAdminAll() {
+      renderAdminViolations();
+      renderAdminProgress();
+      renderAdminRules();
+      renderAdminHistory();
+      renderAdminNotes();
+      renderAdminSettings();
+    }
+
+    /* Violations */
+    function addViolation(e) {
+      e.preventDefault();
+      const level = Number(document.getElementById('viol-level').value);
+      const title = document.getElementById('viol-title').value.trim();
+      const reason = document.getElementById('viol-reason').value.trim();
+      state.violations.unshift({ id: Date.now(), date: getTodayStr(), level, title, reason });
+      saveState();
+      document.getElementById('viol-title').value = '';
+      document.getElementById('viol-reason').value = '';
+      renderAdminViolations();
+      showToast('Catatan pelanggaran ditambahkan.', 'success');
+    }
+
+    function renderAdminViolations() {
+      const list = document.getElementById('admin-violations-list');
+      if (state.violations.length === 0) {
+        list.innerHTML = `<div class="card-3d p-5 text-center text-sm text-[#B56291]">Alhamdulillah, belum ada catatan pelanggaran.</div>`;
+        return;
+      }
+      list.innerHTML = state.violations.map(v => {
+        const info = VIOLATION_LEVELS[v.level] || VIOLATION_LEVELS[1];
+        return `
+          <div class="card-3d p-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <span class="px-2.5 py-1 rounded-full text-xs font-bold border ${info.color}">Tingkat ${v.level}: ${info.label}</span>
+              <span class="text-[11px] font-bold text-[#B56291]">${formatDisplayDate(v.date)}</span>
+            </div>
+            <div class="font-bold text-sm text-[#8F4470]">${v.title}</div>
+            <p class="text-xs text-[#592C47] mt-1">${v.reason}</p>
+          </div>
+        `;
+      }).join('');
+    }
+
+    /* Progress & Weekly Eval */
+    function renderAdminProgress() {
+      const catEl = document.getElementById('admin-category-progress');
+      catEl.innerHTML = Object.entries(CATEGORIES).map(([catId, info]) => {
+        let total = 0, done = 0;
+        state.history.forEach(h => {
+          h.items.filter(i => String(i.cat) === String(catId)).forEach(i => {
+            total++;
+            if (i.status === 'done') done++;
+          });
+        });
+        const pct = total > 0 ? Math.round((done / total) * 100) : 0;
+        return `
+          <div>
+            <div class="flex justify-between text-xs font-bold text-[#8F4470] mb-1">
+              <span>${info.icon} ${info.name}</span>
+              <span>${pct}% (${done}/${total})</span>
+            </div>
+            <div class="w-full h-3 rounded-full bg-[#FCE5F0] overflow-hidden">
+              <div class="h-full rounded-full bg-gradient-to-r from-[#F6B8D5] to-[#D986B5]" style="width: ${pct}%"></div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      const evalList = document.getElementById('admin-eval-list');
+      evalList.innerHTML = state.weeklyEvals.map(ev => `
+        <div class="card-3d p-4">
+          <div class="font-bold text-sm text-[#8F4470]">📋 ${ev.week}</div>
+          <p class="text-xs text-[#592C47] mt-1">${ev.note}</p>
+        </div>
+      `).join('');
+    }
+
+    function addWeeklyEval(e) {
+      e.preventDefault();
+      const week = document.getElementById('eval-week').value.trim();
+      const note = document.getElementById('eval-note').value.trim();
+      state.weeklyEvals.unshift({ id: Date.now(), week, note });
+      saveState();
+      document.getElementById('eval-week').value = '';
+      document.getElementById('eval-note').value = '';
+      renderAdminProgress();
+      showToast('Evaluasi mingguan tersimpan!', 'success');
+    }
+
+    /* Manage Rules */
+    function addRule(e) {
+      e.preventDefault();
+      const cat = Number(document.getElementById('rule-cat').value);
+      const text = document.getElementById('rule-text').value.trim();
+      if (!text) return;
+      state.rules.push({ id: Date.now(), cat, text });
+      saveState();
+      document.getElementById('rule-text').value = '';
+      renderAdminRules();
+      showToast('Peraturan baru ditambahkan & sinkron ke Nida!', 'success');
+    }
+
+    function deleteRule(id) {
+      state.rules = state.rules.filter(r => r.id !== id);
+      saveState();
+      renderAdminRules();
+      showToast('Peraturan dihapus.', 'info');
+    }
+
+    function renderAdminRules() {
+      const list = document.getElementById('admin-rules-list');
+      list.innerHTML = Object.entries(CATEGORIES).map(([catId, info]) => {
+        const rules = state.rules.filter(r => String(r.cat) === String(catId));
+        return `
+          <div class="card-3d p-4">
+            <h3 class="font-bold text-sm text-[#8F4470] mb-2">${info.icon} ${catId}. ${info.name}</h3>
+            <div class="space-y-2">
+              ${rules.length === 0 ? `<div class="text-xs text-[#B56291]">Belum ada aturan.</div>` : rules.map(r => `
+                <div class="flex items-center justify-between p-2.5 rounded-xl bg-[#FFF8FC] border border-[#FCE5F0] text-sm">
+                  <span class="font-medium text-[#592C47]">${r.text}</span>
+                  <button onclick="deleteRule(${r.id})" class="text-xs font-bold text-rose-500 hover:underline px-2">Hapus</button>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    /* Activity History */
+    function renderAdminHistory() {
+      const list = document.getElementById('admin-history-list');
+      if (state.history.length === 0) {
+        list.innerHTML = `<div class="card-3d p-5 text-center text-sm text-[#B56291]">Belum ada laporan yang dikirim Nida.</div>`;
+        return;
+      }
+      list.innerHTML = state.history.map(h => `
+        <div class="card-3d p-4">
+          <div class="flex justify-between items-center border-b border-[#FCE5F0] pb-2 mb-3">
+            <div class="font-bold text-[#8F4470]">📅 ${formatDisplayDate(h.date)}</div>
+            <span class="badge-glossy px-3 py-1 rounded-full text-xs font-bold text-[#8F4470]">${h.doneCount} / ${h.totalCount} Terlaksana</span>
+          </div>
+          <div class="space-y-2">
+            ${h.items.map(i => `
+              <div class="text-xs p-2 rounded-xl ${i.status === 'done' ? 'bg-emerald-50 text-emerald-800' : 'bg-rose-50 text-rose-800'}">
+                <div class="font-bold">${i.status === 'done' ? '✓' : '✕'} ${i.text}</div>
+                ${i.reason ? `<div class="mt-0.5 italic">Alasan: ${i.reason}</div>` : ''}
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    /* Admin Notes */
+    function addSisterNote(e) {
+      e.preventDefault();
+      const text = document.getElementById('note-text').value.trim();
+      if (!text) return;
+      state.notes.unshift({ id: Date.now(), date: getTodayStr(), text });
+      saveState();
+      document.getElementById('note-text').value = '';
+      renderAdminNotes();
+      showToast('Pesan terkirim ke Sister Notes Nida! 💌', 'success');
+    }
+
+    function renderAdminNotes() {
+      const list = document.getElementById('admin-notes-list');
+      list.innerHTML = state.notes.map(n => `
+        <div class="card-3d p-4">
+          <div class="text-[11px] font-bold text-[#B56291]">${formatDisplayDate(n.date)}</div>
+          <p class="text-sm text-[#592C47] font-medium mt-1">${n.text}</p>
+        </div>
+      `).join('');
+    }
+
+    /* Settings */
+    function renderAdminSettings() {
+      document.getElementById('set-nida-pass').value = state.passwords.nida;
+      document.getElementById('set-admin-pass').value = state.passwords.admin;
+      const list = document.getElementById('admin-contact-list');
+      list.innerHTML = state.contacts.map(c => `
+        <div class="flex items-center justify-between p-2.5 rounded-xl bg-[#FFF8FC] border border-[#FCE5F0] text-xs font-bold">
+          <span>${c.name} — ${c.phone}</span>
+          <button onclick="deleteContact(${c.id})" class="text-rose-500">Hapus</button>
+        </div>
+      `).join('');
+    }
+
+    function updatePasswords(e) {
+      e.preventDefault();
+      state.passwords.nida = document.getElementById('set-nida-pass').value.trim();
+      state.passwords.admin = document.getElementById('set-admin-pass').value.trim();
+      saveState();
+      showToast('Kata sandi berhasil diperbarui!', 'success');
+    }
+
+    function addContact(e) {
+      e.preventDefault();
+      const name = document.getElementById('contact-name').value.trim();
+      const phone = document.getElementById('contact-phone').value.trim();
+      state.contacts.push({ id: Date.now(), name, phone });
+      saveState();
+      document.getElementById('contact-name').value = '';
+      document.getElementById('contact-phone').value = '';
+      renderAdminSettings();
+      showToast('Kontak darurat ditambahkan!', 'success');
+    }
+
+    function deleteContact(id) {
+      state.contacts = state.contacts.filter(c => c.id !== id);
+      saveState();
+      renderAdminSettings();
+    }
+  </script>
+</body>
+</html>
